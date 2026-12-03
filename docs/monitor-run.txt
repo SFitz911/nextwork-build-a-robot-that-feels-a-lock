@@ -1,0 +1,2 @@
+monitor: 801 force samples, 0 decisions; max force 4.3 g; final angle 20; fault=False
+no contact detected
